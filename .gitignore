@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+*.parquet
+*.csv
+*.zip
+*.tar.gz
+*.log
+*.json
+
+.ipynb_checkpoints/
+data/
+lib/
